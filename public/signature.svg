@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <filter id="ink">
+      <feDropShadow dx="0.8" dy="1.2" stdDeviation="1.8"
+                    flood-color="#1a1a1a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Cream paper background -->
+  <rect width="800" height="600" fill="#FAF9F6"/>
+
+  <g filter="url(#ink)">
+    <!-- ══════════════════════════════════════════════
+         C  — large sweeping capital
+    ══════════════════════════════════════════════ -->
+    <path d="M 218,198
+             C 188,172 135,173 108,205
+             C 80,240 80,290 98,322
+             C 116,355 155,374 192,370
+             C 215,368 233,355 245,340"
+          stroke="#1a1a1a" stroke-width="5.5" fill="none"
+          stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         h  — rises from tail of C, ascender to ~y195
+    ══════════════════════════════════════════════ -->
+    <!-- ascender -->
+    <path d="M 245,340 C 253,328 258,310 255,195"
+          stroke="#1a1a1a" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <!-- bowl -->
+    <path d="M 255,283 C 270,260 294,254 308,268
+             C 322,284 320,318 318,348"
+          stroke="#1a1a1a" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         r
+    ══════════════════════════════════════════════ -->
+    <path d="M 318,348 C 321,325 323,296 321,280"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 322,290 C 336,268 354,262 369,268"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         i  (dot + stem)
+    ══════════════════════════════════════════════ -->
+    <ellipse cx="381" cy="255" rx="4" ry="5.5" fill="#1a1a1a"/>
+    <path d="M 378,274 C 380,304 381,328 379,350"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         s
+    ══════════════════════════════════════════════ -->
+    <path d="M 384,350
+             C 397,360 415,350 413,334
+             C 411,318 394,312 396,296
+             C 398,280 414,272 430,278"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         t  (stem + crossbar)
+    ══════════════════════════════════════════════ -->
+    <path d="M 436,248 C 436,285 437,320 437,350"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 426,302 L 450,300"
+          stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         i  (dot + stem)
+    ══════════════════════════════════════════════ -->
+    <ellipse cx="452" cy="255" rx="4" ry="5.5" fill="#1a1a1a"/>
+    <path d="M 449,274 C 451,304 452,328 450,350"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         n
+    ══════════════════════════════════════════════ -->
+    <path d="M 454,350 C 456,325 458,296 456,282
+             C 460,265 480,258 492,272
+             C 504,287 502,322 500,350"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         a
+    ══════════════════════════════════════════════ -->
+    <path d="M 504,350
+             C 506,326 504,298 500,282
+             C 494,264 476,261 469,274
+             C 461,290 466,322 471,340
+             C 477,358 493,366 504,355
+             L 505,350"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         X  — bold, slightly calligraphic crossing
+    ══════════════════════════════════════════════ -->
+    <path d="M 542,240 C 550,272 558,315 562,352"
+          stroke="#1a1a1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 562,240 C 556,272 548,315 544,352"
+          stroke="#1a1a1a" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         i  (dot + stem)
+    ══════════════════════════════════════════════ -->
+    <ellipse cx="580" cy="260" rx="4" ry="5.5" fill="#1a1a1a"/>
+    <path d="M 577,278 C 579,308 580,330 578,352"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         a
+    ══════════════════════════════════════════════ -->
+    <path d="M 610,282
+             C 607,265 592,262 585,276
+             C 577,292 582,325 588,344
+             C 594,362 610,368 620,358
+             C 621,346 620,308 617,282"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ══════════════════════════════════════════════
+         o  + trailing ink lift
+    ══════════════════════════════════════════════ -->
+    <path d="M 632,302
+             C 632,265 678,265 678,302
+             C 678,342 632,342 632,302"
+          stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 678,305 C 684,348 678,365 668,370"
+          stroke="#1a1a1a" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- ════════════════════════════════════════════════
+       Gold underline flourish
+  ════════════════════════════════════════════════ -->
+  <path d="M 80,400
+           C 180,420 360,428 540,418
+           C 620,413 675,406 718,396"
+        stroke="#C9A84C" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- subtle second line for depth -->
+  <path d="M 80,406 C 130,410 180,412 220,410"
+        stroke="#C9A84C" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Artist name caption -->
+  <text x="400" y="480"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="13"
+        font-style="italic"
+        letter-spacing="4"
+        fill="#6b6b6b"
+        text-anchor="middle">CHRISTINA XIAO</text>
+</svg>
