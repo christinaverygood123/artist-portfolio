@@ -40,9 +40,9 @@ export default function Navbar() {
           margin: '0 auto',
           padding: '0 2rem',
           height: '72px',
-          display: 'flex',
+          display: 'grid',
+          gridTemplateColumns: '1fr auto 1fr',
           alignItems: 'center',
-          justifyContent: 'space-between',
         }}
       >
         {/* Brand */}
@@ -60,10 +60,9 @@ export default function Navbar() {
           Christina Xiao
         </Link>
 
-        {/* Desktop links */}
+        {/* Desktop links — center column */}
         <ul
           style={{
-            display: 'flex',
             gap: '2.5rem',
             listStyle: 'none',
             margin: 0,
@@ -78,7 +77,8 @@ export default function Navbar() {
                 className="nav-link"
                 style={{
                   fontFamily: 'var(--font-dm-sans, sans-serif)',
-                  fontSize: '0.8rem',
+                  fontSize: '0.85rem',
+                  fontWeight: 700,
                   letterSpacing: '0.12em',
                   textTransform: 'uppercase',
                   color: '#1a1a1a',
@@ -91,16 +91,17 @@ export default function Navbar() {
           ))}
         </ul>
 
+        {/* Right spacer */}
+        <div />
+
         {/* Mobile hamburger */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden"
+          className="flex flex-col md:hidden"
           style={{
             background: 'none',
             border: 'none',
             cursor: 'pointer',
-            display: 'flex',
-            flexDirection: 'column',
             gap: '5px',
             padding: '4px',
           }}
